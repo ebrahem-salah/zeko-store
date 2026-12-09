@@ -278,6 +278,15 @@ export default function HomePage() {
                 <span>واتساب زيكو ستور</span>
               </a>
 
+              {/* Track Order Quick Link */}
+              <Link
+                href="/track-order"
+                className="hidden md:flex items-center gap-1.5 px-3 py-2 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-xs font-bold transition"
+                title="تتبع حالة طلبك برقم الأوردر أو الموبايل"
+              >
+                <span>تتبع طلبك</span>
+              </Link>
+
               {/* Theme Toggle Button */}
               <ThemeToggle />
 
@@ -643,6 +652,12 @@ export default function HomePage() {
             <div className="space-y-2">
               <h4 className="text-white font-bold text-sm">عن المتجر والسياسات</h4>
               <ul className="space-y-2 text-zinc-400">
+                <li>
+                  <Link href="/track-order" className="hover:text-white transition flex items-center gap-1.5">
+                    <span>←</span>
+                    <span>تتبع حالة طلبك (Track Order)</span>
+                  </Link>
+                </li>
                 <li>
                   <Link href="/about" className="hover:text-white transition flex items-center gap-1.5">
                     <span>←</span>
